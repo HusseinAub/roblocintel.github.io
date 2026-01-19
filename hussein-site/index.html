@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hussein Hussein · Robotics & Intelligent Systems</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <img class="avatar" src="assets/photo.jpg" alt="Hussein Hussein" />
+      <div class="hgroup">
+        <h1>Hussein Hussein</h1>
+        <div class="tagline">
+          Assistant Professor · Mechanical Engineering · AUB (MSFEA)<br/>
+          Robotics Locomotion & Intelligence Lab · Legged Robots · Control & Learning
+        </div>
+      </div>
+    </header>
+
+    <nav class="nav" aria-label="Primary">
+      <a class="active" href="index.html">Home</a>
+      <a href="team.html">Team</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+      <h2>About</h2>
+      <p>
+        I am an Assistant Professor in the Mechanical Engineering Department at the American University of Beirut (MSFEA),
+        where I am establishing the <b>Robotics Locomotion and Intelligence Lab</b>.
+        My research focuses on enabling robots—particularly <b>quadruped robots</b>—to operate autonomously and reliably
+        in realistic environments to accomplish useful tasks.
+      </p>
+
+      <div class="card">
+        <h2>Core focus (Quadrupeds: Unitree Go1 & Go2)</h2>
+        <ul>
+          <li><b>Physics-informed state estimation</b> from proprioception (IMU + motor angles/torques): contact states, GRFs, motion history</li>
+          <li><b>Locomotion control</b>: MPC / whole-body control, redundancy resolution, torque optimization</li>
+          <li><b>Robot learning</b>: physics-informed RL for robustness and sim-to-real transfer</li>
+          <li><b>Navigation</b>: dynamic obstacle handling + semantic mapping with locomotion constraints</li>
+          <li><b>Task-level autonomy</b>: LLM-based orchestration via structured function calling</li>
+        </ul>
+      </div>
+
+      <h2>Other research directions</h2>
+      <ul>
+        <li>Modular robotics based on programmable magnets (collaborations with EPFL and Lebanese University)</li>
+        <li>Metamaterials & 4D printing for automated devices from a single print</li>
+        <li>Electrothermal bimorph modeling for optics (collaboration with University of Washington)</li>
+        <li>MEMS inertial sensors and micro-robots (including near-zero stiffness accelerometers)</li>
+      </ul>
+
+      <p class="small">
+        Last updated: January 19, 2026.
+      </p>
+    </main>
+
+    <footer class="footer">
+      © <span id="y"></span> Hussein Hussein · Hosted on GitHub Pages
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

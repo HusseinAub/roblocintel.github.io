@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Team · Robotics Locomotion & Intelligence Lab</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <img class="avatar" src="assets/photo.jpg" alt="Hussein Hussein" />
+      <div class="hgroup">
+        <h1>Robotics Locomotion & Intelligence Lab</h1>
+        <div class="tagline">American University of Beirut (MSFEA) · Legged Robotics · Control & Learning</div>
+      </div>
+    </header>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a class="active" href="team.html">Team</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+      <p>
+        We operate with a student pipeline that supports continuity: <b>VIP/URVP volunteering → FYP → RA/MSc → PhD</b>.
+      </p>
+
+      <div class="card">
+        <h2>Principal Investigator</h2>
+        <ul>
+          <li><b>Hussein Hussein</b> (AUB, Mechanical Engineering) — robotics locomotion, estimation, control, learning, and system integration</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>PhD Students (Core research)</h2>
+        <ul>
+          <li><b>Mohamad Kanaan</b> — ORB-SLAM3 on Go1; MPC (quadratic + nonlinear) for GRF estimation; whole-body control with prioritized tasks; integration & supervision</li>
+          <li><b>Marwah Al-Sakkaf</b> — workspace feasibility under geometric/torque/load constraints; learning-based height-map generation (simulation-driven); RL expertise (Isaac Sim/Lab)</li>
+          <li><b>Incoming PhD student (MCF-funded, expected)</b> — quadruped locomotion and control</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Master’s Theses / Master Students</h2>
+        <ul>
+          <li><b>Kawthar Zaidan</b> (MSc completed; currently RA) — MPC for torque minimization; validated on MATLAB Simscape, Gazebo, and hardware</li>
+          <li><b>Khaled Al Sweid</b> (MSc ongoing) — stability-aware planning: global SLAM + local height-map refinement + foothold selection</li>
+          <li><b>Mohammad Hussein Fadlallah</b> (MSc ongoing) — physics-informed ML and filters for state estimation (pose/velocity/contact/forces) using IMU + motor states + dynamics/kinematics constraints</li>
+          <li><b>Malek Bakkar</b> (MSc) — LLM-based manipulation pipeline on Dobot CR10: dual cameras, YOLO+depth, MoveIt planning, gripper control</li>
+          <li><b>Abdallah Makke</b> (MSc) — LLM orchestration and function calling for perception + motion planning integration</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Research Assistants</h2>
+        <ul>
+          <li><b>Kawthar Zaidan</b> — MPC implementation and torque-minimization pipeline</li>
+          <li><b>Hadi Shokor</b> — probabilistic height-map package; ROS1→ROS2 migration; Go2 sensing/commands integration; NN height-map estimation support</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Final Year Projects (FYP) and demos</h2>
+        <ul>
+          <li><b>Go1 proprioception-based estimation</b> — Hamza Jomaa, Jack Challita, Ali Ftouni, Rhea Dagher: contact estimation + trajectory estimation using motor states and IMU; real-time LSTM terrain classification</li>
+          <li><b>Firefighting demo</b> — Ralf Najjar, Samer Kanaan, Carl Sayed Moawad, Karl Hajjar: automated fire extinguisher; planned integration with the quadruped</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>VIP / Undergraduate researchers</h2>
+        <ul>
+          <li><b>20–25 undergraduate students</b> (VIP and URVP cohorts): implementation of high/low-level commands on Go1; tooling & testing; supporting graduate students on focused tasks</li>
+        </ul>
+      </div>
+    </main>
+
+    <footer class="footer">© <span id="y"></span> Hussein Hussein</footer>
+  </div>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>

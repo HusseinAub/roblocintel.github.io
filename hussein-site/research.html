@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Research · Hussein Hussein</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <img class="avatar" src="assets/photo.jpg" alt="Hussein Hussein" />
+      <div class="hgroup">
+        <h1>Research</h1>
+        <div class="tagline">Toward Intelligent Quadruped Robots for Real-World Applications</div>
+      </div>
+    </header>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="team.html">Team</a>
+      <a class="active" href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+      <h2>Vision</h2>
+      <p>
+        Our long-term goal is to advance the autonomous and reliable operation of legged robots in realistic environments.
+        We emphasize <b>integration</b> across estimation, learning, navigation, control, and task-level decision making.
+      </p>
+
+      <div class="card">
+        <h2>Work packages (URB 2026–27)</h2>
+        <ul>
+          <li><b>WP1 — Physics-informed state estimation</b>: contact states, GRFs, and motion history from IMU + motor sensing with physics-informed losses</li>
+          <li><b>WP2 — Physics-informed reinforcement learning</b>: contact-aware locomotion, impact regulation, robustness and sim-to-real transfer</li>
+          <li><b>WP3 — Dynamic & semantic navigation</b>: dynamic obstacle handling + semantic mapping while accounting for locomotion constraints and foothold feasibility</li>
+          <li><b>WP4 — Task-level orchestration</b>: LLMs as high-level reasoning engines coordinating reusable robot functions via structured function calling</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Platforms & tools</h2>
+        <ul>
+          <li><b>Robots</b>: Unitree Go1 & Go2 quadrupeds; Dobot CR10 arm; onboard/external sensors (IMUs, depth cameras, LiDAR)</li>
+          <li><b>Simulation</b>: Gazebo (ROS1/ROS2), NVIDIA Isaac Sim & Isaac Lab</li>
+          <li><b>Software</b>: rigid-body dynamics libraries (e.g., Pinocchio), motion planning/control frameworks, modern ML toolchains</li>
+          <li><b>Compute</b>: student GPU laptops and access to AUB VLABS / HPC infrastructure</li>
+        </ul>
+      </div>
+
+      <h2>Research themes</h2>
+      <ul>
+        <li><b>Locomotion cycle integration</b>: environment awareness → planning → gait/trajectory generation → torque control → feedback</li>
+        <li><b>Proprioception-first autonomy</b>: robust estimation and learning that remains reliable when exteroception degrades</li>
+        <li><b>Reusable software components</b>: modular estimation, control, navigation and orchestration blocks usable in research and teaching</li>
+      </ul>
+
+      <p class="small">
+        Interested in collaboration or student projects? See <a href="contact.html">Contact</a>.
+      </p>
+    </main>
+
+    <footer class="footer">© <span id="y"></span> Hussein Hussein</footer>
+  </div>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
